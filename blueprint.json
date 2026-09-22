@@ -4,18 +4,53 @@
   "description": "Build custom forms with drag-and-drop, collect submissions in Commander Tables, and trigger automations — powered by Commander Tables, Connections, and Automations. Replaces Typeform, Tally, and JotForm.",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "forms", "surveys", "drag-and-drop", "submissions", "automations", "webhooks"],
+  "tags": [
+    "react",
+    "typescript",
+    "forms",
+    "surveys",
+    "drag-and-drop",
+    "submissions",
+    "automations",
+    "webhooks"
+  ],
   "is_featured": true,
   "difficulty": "intermediate",
   "estimated_time": "3-4 hours",
-  "commander_tools": ["Tables", "Connections", "Automations", "Contacts", "Email"],
+  "commander_tools": [
+    "Tables",
+    "Connections",
+    "Automations",
+    "Contacts",
+    "Email"
+  ],
   "app_type": "cx+ex",
   "sections": [
-    { "id": "form-builder", "name": "Form Builder", "purpose": "Visual form builder with field palette, drag-and-drop ordering, field settings panel, multi-step configuration, and live preview" },
-    { "id": "public-form", "name": "Public Form", "purpose": "Public form renderer with validation, multi-step navigation, progress bar, and success screen" },
-    { "id": "submissions", "name": "Submissions", "purpose": "Submission inbox with table view, individual response view, CSV export, and submission charts" },
-    { "id": "automations", "name": "Automations", "purpose": "Webhook triggers, email notifications on submission, contact creation from form data" },
-    { "id": "dashboard", "name": "Dashboard", "purpose": "Form analytics: submission count, completion rate, field drop-off, response trends" }
+    {
+      "id": "form-builder",
+      "name": "Form Builder",
+      "purpose": "Visual form builder with field palette, drag-and-drop ordering, field settings panel, multi-step configuration, and live preview"
+    },
+    {
+      "id": "public-form",
+      "name": "Public Form",
+      "purpose": "Public form renderer with validation, multi-step navigation, progress bar, and success screen"
+    },
+    {
+      "id": "submissions",
+      "name": "Submissions",
+      "purpose": "Submission inbox with table view, individual response view, CSV export, and submission charts"
+    },
+    {
+      "id": "automations",
+      "name": "Automations",
+      "purpose": "Webhook triggers, email notifications on submission, contact creation from form data"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "purpose": "Form analytics: submission count, completion rate, field drop-off, response trends"
+    }
   ],
   "design": {
     "colorPalette": "Creative — indigo (#6366F1) primary, white background, green for submitted, yellow for partial, red for error",
@@ -26,5 +61,13 @@
   "starter_prompt": "I want to build a custom form builder using the WaymakerOS Custom Form Builder blueprint. Use host_blueprint_get with blueprint_id \"form-builder\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Custom Form Builder Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom form builder with drag-and-drop, submissions, and automations. Replaces Typeform — built on your data, in your workspace.",
-  "seo_keywords": ["form builder template", "custom form builder app", "typeform alternative builder"]
+  "seo_keywords": [
+    "form builder template",
+    "custom form builder app",
+    "typeform alternative builder"
+  ],
+  "topics": [
+    "marketing",
+    "operations"
+  ]
 }
